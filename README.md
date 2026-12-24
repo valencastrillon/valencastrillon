@@ -50,26 +50,6 @@ Hoy me enfoco en tres cosas:
 
 ---
 
-### 💻 YouTube Videos
-
-<div align="center">
-
-  <a href="https://youtu.be/0RH34VmISw8](https://youtu.be/1J0pFpWOr84?si=4E5p4d2dowBjdcP9">
-    <img width="250" src="https://ytcards.demolab.com/?id=0RH34VmISw8&title=To+Do+List+Minimalista+%7C+React+%2B+Tailwind" />
-  </a>
-
-  <a href="https://youtu.be/kkAG2Zme1N0](https://youtu.be/buhe3XtkXZs?si=OObo7cFrAbsvB7H3">
-    <img width="250" src="https://ytcards.demolab.com/?id=kkAG2Zme1N0&title=Piedra+Papel+o+Tijera+%7C+React+Tutorial" />
-  </a>
-
-  <a href="https://youtu.be/vYOxwn170UI">
-    <img width="250" src="https://ytcards.demolab.com/?id=vYOxwn170UI&title=Calculadora+Kawaii+%7C+React" />
-  </a>
-
-</div>
-
----
-
 ⭐️ *Gracias por visitar mi perfil — siempre hay algo nuevo que crear y aprender.*
 
 
